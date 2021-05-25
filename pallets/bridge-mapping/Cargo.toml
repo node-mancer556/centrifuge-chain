@@ -3,21 +3,16 @@ authors = ['buterajay@protonmail.com']
 description = 'Access control list for bridge paths across chains'
 edition = '2018'
 license = "LGPL-3.0"
-name = 'bridge-mapping'
-repository = "https://github.com/centrifuge/centrifuge-chain/pallets/bridge-acl"
-version = '1.0.0'
+name = 'pallet-bridge-mapping'
+repository = "https://github.com/centrifuge/centrifuge-chain/pallets/bridge-mapping"
+version = '2.0.0'
 
 [package.metadata.docs.rs]
 targets = ['x86_64-unknown-linux-gnu']
 
-# alias "parity-scale-code" to "codec"
-[dependencies.codec]
-default-features = false
-features = ['derive']
-package = 'parity-scale-codec'
-version = '2.0.0'
-
 [dependencies]
+codec = { package = 'parity-scale-codec', version = '2.0.0', features = ['derive'] , default-features = false }
+
 frame-support = { git = "https://github.com/centrifuge/substrate", default-features = false , branch = "master" }
 frame-system = { git = "https://github.com/centrifuge/substrate", default-features = false , branch = "master" }
 sp-runtime = { git = "https://github.com/centrifuge/substrate", default-features = false , branch = "master" }
